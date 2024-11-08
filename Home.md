@@ -4,9 +4,9 @@ This wiki provides short manuals and background information about features of th
 
 It is sectioned according to the main features of the userscript:
 
-Readability
-Reply Form
-Watched threads
-EPUB/CBZ Export
-Synchronization by Account or File
-Interaction with App
+* Readability
+* Reply Form
+* Watched threads
+* EPUB/CBZ Export
+* Synchronization by Account or File
+* Interaction with App

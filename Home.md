@@ -9,4 +9,3 @@ It is sectioned according to the main features of the userscript:
 * Watched threads
 * EPUB/CBZ Export
 * Synchronization by Account or File
-* Interaction with App
